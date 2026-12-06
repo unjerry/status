@@ -596,3 +596,55 @@ TaoQi
 
 2117魔法药瓶游戏 
 
+
+
+
+20261204
+doodle              -1310-fhfx
+fhfx                -1400-fhfx
+fhfx                -1450-steklov   +minor(fhfx)
+steklov             -1540-steklov
+steklov             -1630-yxk       +minor(做饭，fhfx)
+yxk                 -1720-yxk       +minor(吃饭)
+yxk                 -1810-capri
+capri               -1900-capri
+capri               -1950-capri
+capri               -2040-capri
+capri               -2130-sleep
+
+
+
+
+20261205
+sleep               -0830-fhfx      +minor(cook)
+fhfx                -0920-fhfx      +minor(breakfast)
+fhfx                -1010-yxk
+yxk                 -1100-yxk       +minor(pack for go outside)
+yxk                 -1150-go outside
+
+go outside          -1840-capri
+capri               -1930-capri
+capri               -2020-capri
+capri               -2110-capri
+capri               -2200-sleep
+
+
+20261206
+sleep               -1000-doodle            +minor(cook)
+doodle              -1050-doodle            +minor(capri)
+doodle              -1140-fhfx
+fhfx                -1230-fhfx
+fhfx                -1320-steklov
+steklov             -1410-steklov
+steklov             -1500-FVEM
+FVEM                -1550-FVEM
+FVEM                -1640-go outside dinner
+go outside dinner   -1730-FVEM
+FVEM                -1820-capri             +minor(FVEM)
+capri               -1910-capri             +minor(读经)
+capri               -2000-capri
+capri               -2050-capri
+capri               -2140-sleep
+
+
+
