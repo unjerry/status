@@ -613,8 +613,6 @@ capri               -2040-capri
 capri               -2130-sleep
 
 
-
-
 20261205
 sleep               -0830-fhfx      +minor(cook)
 fhfx                -0920-fhfx      +minor(breakfast)
@@ -646,5 +644,22 @@ capri               -2000-capri
 capri               -2050-capri
 capri               -2140-sleep
 
+
+20261207
+sleep               -0440-petitplanet
+petitplanet         -0530-petitplanet       +minor(phone_test tidy up)              +minor(cook breakfast)
+petitplanet         -0620-doodle blender    +minor(phone_test tidy up)              +minor(cook breakfast)
+doodle              -0710-yxk
+yxk                 -0800-yxk
+yxk                 -0850-fhfx
+fhfx                -0940-sleep DAO
+
+sleep               -1310-fhfx              +minor(yxk)
+fhfx                -1400-fhfx
+fhfx                -1450-go outside eat
+
+go outside          -2000-
+                    -2050-
+                    -2140-
 
 
