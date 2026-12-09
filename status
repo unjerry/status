@@ -639,7 +639,7 @@ FVEM                -1550-FVEM
 FVEM                -1640-go outside dinner
 go outside dinner   -1730-FVEM
 FVEM                -1820-capri             +minor(FVEM)
-capri               -1910-capri             +minor(读经)
+capri               -1910-capri             +minor(read&tell bible)
 capri               -2000-capri
 capri               -2050-capri
 capri               -2140-sleep
@@ -662,4 +662,11 @@ go outside          -2000-
                     -2050-
                     -2140-
 
+
+20261208
+class
+
+
+20261209
+                    -0900-
 
