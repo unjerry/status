@@ -628,8 +628,8 @@ capri               -2200-sleep
 
 
 20261206
-sleep               -1000-doodle            +minor(cook)
-doodle              -1050-doodle            +minor(capri)
+sleep               -1000-doodle                    +minor(cook)
+doodle              -1050-doodle                    +minor(capri)
 doodle              -1140-fhfx
 fhfx                -1230-fhfx
 fhfx                -1320-steklov
@@ -638,8 +638,8 @@ steklov             -1500-FVEM
 FVEM                -1550-FVEM
 FVEM                -1640-go outside dinner
 go outside dinner   -1730-FVEM
-FVEM                -1820-capri             +minor(FVEM)
-capri               -1910-capri             +minor(read&tell bible)
+FVEM                -1820-capri                     +minor(FVEM)
+capri               -1910-capri                     +minor(read&tell bible)
 capri               -2000-capri
 capri               -2050-capri
 capri               -2140-sleep
@@ -647,14 +647,14 @@ capri               -2140-sleep
 
 20261207
 sleep               -0440-petitplanet
-petitplanet         -0530-petitplanet       +minor(phone_test tidy up)              +minor(cook breakfast)
-petitplanet         -0620-doodle blender    +minor(phone_test tidy up)              +minor(cook breakfast)
+petitplanet         -0530-petitplanet               +minor(phone_test tidy up)              +minor(cook breakfast)
+petitplanet         -0620-doodle blender            +minor(phone_test tidy up)              +minor(cook breakfast)
 doodle              -0710-yxk
 yxk                 -0800-yxk
 yxk                 -0850-fhfx
 fhfx                -0940-sleep DAO
 
-sleep               -1310-fhfx              +minor(yxk)
+sleep               -1310-fhfx                      +minor(yxk)
 fhfx                -1400-fhfx
 fhfx                -1450-go outside eat
 
@@ -668,5 +668,5 @@ class
 
 
 20261209
-                    -0900-
+                    -0900-resynchronization         +minor()
 
