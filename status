@@ -654,7 +654,7 @@ yxk                 -0800-yxk
 yxk                 -0850-fhfx
 fhfx                -0940-sleep DAO
 
-sleep               -1310-fhfx                      +minor(yxk)
+sleep                       -1310-fhfx                          +minor(yxk)
 fhfx                -1400-fhfx
 fhfx                -1450-go outside eat
 
@@ -667,6 +667,14 @@ go outside          -2000-
 class
 
 
-20261209
-                    -0900-resynchronization         +minor()
+20261209    fhfx    yxk-dhp     dha-research        capri       FVEM        playground school   
+                            -0900-resynchronization             +minor()
+resynchronization           -0950-playground school doodle
+playground school doodle    -1040-playground school doodle
+playground school doodle    -1130-playground school doodle
+playground school doodle    -1220-playground school doodle      +minor(dha-research)
+dha-research                -1310-launch
 
+
+20261210
+                            -1130-
