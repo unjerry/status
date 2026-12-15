@@ -730,6 +730,16 @@ have_dinner                 -1800-
 yxk-dhp                     -2140-rest
 
 
+20261215
+sleep                       -0700-blender invaus doodle
+blender invaus doodle       -0750-breakfast                     +minor(yxk-dhp)
+breakfast                   -0840-yxk-dhp
+yxk-dhp                     -0930-yxk-dhp
+yxk-dhp                     -1020-
+                            -1110-
+                            -1200-have_launch go_outside
+
+
 
 
 
