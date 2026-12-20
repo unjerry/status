@@ -765,5 +765,26 @@ have_dinner                 -1920-FVEM
 gpt 合并了， 默哀
 
 
+20261218
+                            -1150-luanch
+                            -1240-luanch
+                            -1330-blender
+                            -1420-
+
+
+20261219
+have_launch                 -1240-TidyUp
+have_launch                 -1330-FVEM
+FVEM                        -1420-FVEM
+FVEM                        -1510-fhfx
+fhfx                        -1600-FVEM
+FVEM                        -1600-CAS
+CAS                         -1650-novel
+novel                       -1740-have_dinner
+have_dinner                 -1830-
+have_launch                 -1920-
+have_launch                 -2010-FVEM
+have_launch                 -2100-FVEM
+
 
 
