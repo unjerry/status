@@ -787,4 +787,29 @@ have_launch                 -2010-FVEM
 have_launch                 -2100-FVEM
 
 
+20261220
+                            -0920-novel                         +minor(have_breakfast)
+novel                       -1030-novel                         +minor(capri)
+                            -1120-FVEM                          
+                            -1210-
+                            -1300-
+                            -1350-
+                            -1440-
+                            -1530-FVEM
+                            -1620-have_dinner
+                            -1710-FVEM
+                            -1800-have_dinner
+                            -1850-have_dinner
+                            -1940-have_dinner
+                            -2030-have_dinner
+                            -2120-have_dinner
+
+
+20261221
+                            -1200-chat
+                            -1250-chat
+                            -1340-FVEM modelingwithgpt
+                            -1430-
+
+
 
